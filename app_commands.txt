@@ -1,0 +1,8 @@
+cREDS
+------
+Kamau njenga
+Kamau@303
+
+
+1. connector/api/variation?per_page=3000&not_for_selling=0 - support store locstion query param
+2. Add api to get a logged in user's data - should include the store location.
